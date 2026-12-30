@@ -73,9 +73,9 @@ O que vem a seguir:
 ## 🎓 Formação e cursos
 
 - **Engenharia de Software** — Estácio (EaD) · cursando, 3º semestre
-- **Lógica de Programação Básica** — Prêmio Cursos, 40h
-- **Redes de Computadores** — Prêmio Cursos, 40h
-- **Técnico em Informática** — Prêmio Cursos, 40h
+- **Lógica de Programação Básica** 
+- **Redes de Computadores** 
+- **Técnico em Informática** 
 
 ---
 
