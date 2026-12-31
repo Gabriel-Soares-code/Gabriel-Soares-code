@@ -72,7 +72,7 @@ O que vem a seguir:
 
 ## 🎓 Formação e cursos
 
-- **Engenharia de Software** — Estácio (EaD) · cursando, 3º semestre
+- **Engenharia de Software** — cursando, 3º semestre
 - **Lógica de Programação Básica** 
 - **Redes de Computadores** 
 - **Técnico em Informática** 
